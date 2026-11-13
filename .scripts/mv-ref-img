@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+# Find an image by its name and move it to the location where it's actually referenced.
+# It is assumed that image is always referenced in the following way:
+# `![](images/img_filename)`
+#
+# Todo:
+# - if image is refernced multiple times, copy it instead of moving
+# - print what is being done
+
+img_path="$1"
+img_filename=
+dest_dir=
+
+is_available() {
+    for exe in "${@}"; do
+        command -v $exe >/dev/null || {
+            echo "$exe not found" >&2
+            exit 1
+        }
+    done
+}
+
+is_referenced_once() {
+    local ret=1
+    local count=$(rg --files-with-matches $img_path | wc -l)
+    [[ $count == 1 ]] && ret=0
+    return $ret
+}
+
+is_available rg fdfind
+
+is_referenced_once "$img_path" || {
+    echo 'Error: image not found or referenced multiple times' >&2
+    exit 1
+}
+
+dest_dir="$(dirname $(rg --files-with-matches $img_path))"/images
+img_path="$(fdfind $img_path)"
+img_filename="$(basename $img_path)"
+
+if [[ $dest_dir == $(dirname $img_path) ]]; then
+    echo 'Error: image is already in proper directory' >&2
+    exit 1
+fi
+
+mkdir -p "$dest_dir" && ( git mv "$img_path" "$dest_dir" || mv "$img_path" "$dest_dir"; )
