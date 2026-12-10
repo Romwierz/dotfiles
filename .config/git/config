@@ -1,8 +1,5 @@
-[include]
-	path = ~/.config/git/gitconfig.local
-
 [user]
-	name = Romwierz
+    name = Romwierz
 
 [commit]
     template = ~/.config/git/template
@@ -121,3 +118,7 @@
     i    = init
     cl   = clone
     la   = "!git config -l | grep alias | cut -c 7-"
+
+# Include local config at EOF so it overrides main config
+[include]
+    path = ~/.config/git/gitconfig.local
