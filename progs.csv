@@ -1,0 +1,36 @@
+#NAME,              METHOD,      LINK,                                                    PURPOSE,                             NOTES
+stow,               pkg-manager, ,                                                        "automates applying dotfiles",
+lf,                 pkg-manager, ,                                                        "is a TUI file manager",
+i3,                 pkg-manager, ,                                                        "is a simple window manager",
+i3blocks,           pkg-manager, ,                                                        "helps controlling i3 status bar",
+zsh,                pkg-manager, ,                                                        "is a shell with QOL functions",
+fzf,                pkg-manager, ,                                                        "is command-line fuzzy finder",      "may require adding/sourcing shell integration scripts"
+btop,               pkg-manager, ,                                                        "is beautiful TUI resource monitor",
+bat,                pkg-manager, "https://github.com/sharkdp/bat",                        "is for better catting",             "on Ubuntu-based system requires creating a symlink to batcat"
+ssh,                pkg-manager, ,,
+git,                pkg-manager, ,,
+rofi,               pkg-manager, ,,
+rg,                 pkg-manager, ,,
+sd,                 pkg-manager, ,,
+fd-find,            pkg-manager, ,,
+xsel,               pkg-manager, ,,
+xdotool,            pkg-manager, ,,
+moreutils,          pkg-manager, ,,
+libnotify-bin,      pkg-manager, ,,
+tldr,               pkg-manager, ,,
+manpages-dev,       pkg-manager, ,,
+manpages-posix,     pkg-manager, ,,
+manpages-posix-dev, pkg-manager, ,,
+manpages-posix-dev, pkg-manager, ,,
+brave-browser,      manual,      "https://brave.com/linux/",,                                                                              "required by latest neovim versions"
+neovim,             manual,      "https://github.com/neovim/neovim/blob/master/BUILD.md", "is a fun text editor",
+wikiman,            manual,      "https://github.com/filiparag/wikiman",                  "is a universal offline documentation search engine", "besides the binary, wiki sources should be downloaded"
+ueberzugpp,         manual,      "https://github.com/jstkdng/ueberzugpp",                 "draws images in terminal",
+local-send,         manual,      "https://localsend.org/pl/download",                     "is local file sharing utility",
+ctpv,               manual,      "https://github.com/NikitaIvanovV/ctpv",                 "is a terminal file previewer",
+diff-so-fancy,      manual,      "https://github.com/so-fancy/diff-so-fancy",             "makes diffs more readable",
+gitleaks,           manual,      "https://github.com/gitleaks/gitleaks",                  "helps to prevent leaking secrets",
+lazygit,            manual,      "https://github.com/jesseduffield/lazygit",              "is git TUI frontend",
+navi,               manual,      "https://github.com/denisidoro/navi",                    "is an interactive command-line cheatsheet tool",
+tree-sitter,        manual,      "https://github.com/tree-sitter/tree-sitter/releases",   "is a parser generator tool and an incremental parsing library", "required by latest neovim versions, for x86_64 Linux download x64 version"
+typst,              manual,      "https://github.com/typst/typst/releases",               "is like LaTeX but better",
