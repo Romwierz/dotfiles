@@ -58,6 +58,7 @@ fi
         gd="cd ~/Downloads" \
         gP="cd ~/Media/Pictures/Wallpapers" \
         gp="cd ~/Projects" \
+        gm="cd ~/Media" \
         gV="cd ~/Media/Videos" \
         gv="cd ~/Void" \
         gs="cd ~/.scripts" \
